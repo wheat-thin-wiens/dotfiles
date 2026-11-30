@@ -54,6 +54,7 @@ exfatprogs
 eza
 fd
 feh
+file-roller
 filelight
 flatpak-kcm
 flite
@@ -298,7 +299,6 @@ retroarch-assets-xmb
 rofi
 ryujinx
 samba
-screen
 sddm
 sddm-kcm
 shntool
@@ -362,5 +362,6 @@ yay
 yazi
 yt-dlp
 zen-browser-bin
+zoxide
 zram-generator
 zsh

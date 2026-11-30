@@ -109,17 +109,14 @@ return {
     -- tailwind LSP
     vim.lsp.config['tailwindcss'] = {
       cmd = { 'tailwindcss-language-server' },
-      filetypes = { 'tsx', 'jsx' },
-      root_dir = function(fname)
-        local root_pattern = util.root_pattern(
-          'tailwind.config.js',
-          'tailwind.config.ts',
-          'postcss.config.js',
-          'package.json'
-        )
-        -- print(string.format("root directory set as %s", root_pattern(fname)))
-        return root_pattern(fname)
-      end
+      -- filetypes = { 'typescriptreact', 'javascriptreact' },
+      root_markers = {
+        'tailwind.config.js',
+        'tailwind.config.ts',
+        'postcss.config.js',
+        'package.json',
+        '.git'
+      }
     }
 
     vim.lsp.enable('tailwindcss')
