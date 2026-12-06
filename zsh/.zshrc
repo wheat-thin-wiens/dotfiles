@@ -37,3 +37,5 @@ export NVM_DIR="$HOME/.nvm"
 bindkey              '^I'         menu-complete
 bindkey "$terminfo[kcbt]" reverse-menu-complete
 
+alias dev='lxc-attach -n 116 -- /usr/bin/zsh'
+alias bat='batcat'
