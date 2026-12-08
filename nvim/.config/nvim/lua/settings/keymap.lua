@@ -61,6 +61,10 @@ vim.keymap.set("n", "<leader>th", "<cmd> Telescope highlights <CR>", { desc = "[
 -- Neotree
 vim.keymap.set("n", "<C-n>", "<cmd> Neotree toggle <CR>", {})
 
+-- treegen
+vim.keymap.set("n", "<leader>tga", "<cmd> Treegen add <CR>", {})
+vim.keymap.set("n", "<leader>tgr", "<cmd> Treegen remove <CR>", {})
+
 -- Searchbox
 -- vim.keymap.set('n', '<leader>ff', ':SearchBoxIncSearch<CR>', {desc = "[FF]ind", noremap = true})
 -- vim.keymap.set('n', '<leader>fr', ':SearchBoxReplace <CR>', {desc = "[F]ind [R]eplace", noremap = true})

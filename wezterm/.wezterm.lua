@@ -9,12 +9,13 @@ config.color_scheme = "rei"
 
 config.font = wezterm.font(
   -- "Fantasque Sans Mono",
+  -- "Jetbrains Mono",
   -- "MesloLGS Nerd Font Mono",
-  "Jetbrains Mono",
+  "PxPlus IBM VGA8",
   -- "SauceCodePro Nerd Font",
-  { weight = "Bold", italic = false }
+  { weight = "Regular", italic = false }
 )
-config.font_size = 10.5
+config.font_size = 12
 config.enable_tab_bar = false
 config.window_decorations = "RESIZE"
 

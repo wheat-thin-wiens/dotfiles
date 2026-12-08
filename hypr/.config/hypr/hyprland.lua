@@ -1,6 +1,7 @@
 require("modules.binds")
 require("modules.input")
 require("modules.monitors")
+require("modules.rules")
 
 -- Autostart
 hl.on("hyprland.start", function()
@@ -25,7 +26,7 @@ hl.on("hyprland.start", function()
   local paper_path = "/home/ewiens/dotfiles/backgrounds/animated/" .. paper_file
   hl.exec_cmd(string.format(
     "sh -c 'sleep 2; exec mpvpaper -o \"no-audio loop hwdec=auto panscan=1.0\" ALL %q > /home/ewiens/.log/mpvpaper.log 2>&1'",
-    "/home/ewiens/veiled_monolith.mp4"
+    "/home/ewiens/Videos/veiled_monolith.mp4"
   ))
   -- hl.exec_cmd("mpvpaper -o 'no-audio loop hwdec=auto panscan=1.0' ALL " .. paper_path)
   -- hl.exec_cmd("awww-daemon")
@@ -69,7 +70,7 @@ hl.config({
   },
 
   decoration = {
-    rounding = 12,
+    rounding = 8,
 
     blur = {
       enabled = true,

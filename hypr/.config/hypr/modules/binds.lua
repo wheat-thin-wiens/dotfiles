@@ -11,9 +11,11 @@ hl.bind(main_mod .. " + M", hl.dsp.exec_cmd("hyprshutdown"))
 
 -- Programs
 hl.bind(main_mod .. " + SPACE", hl.dsp.exec_cmd("rofi -show drun"))
-hl.bind(main_mod .. " + RETURN", hl.dsp.exec_cmd("wezterm"))
+hl.bind(main_mod .. " + RETURN", hl.dsp.exec_cmd("ghostty"))
 hl.bind(main_mod .. " + B", hl.dsp.exec_cmd("zen-browser"))
 hl.bind(main_mod .. " + E", hl.dsp.exec_cmd("nemo"))
+hl.bind(main_mod .. " + O", hl.dsp.exec_cmd("obsidian"))
+hl.bind(main_mod .. " + H", hl.dsp.exec_cmd("hermes-desktop"))
 
 -- Windows
 hl.bind(main_mod .. " + V", hl.dsp.window.float({ action = "toggle" }))

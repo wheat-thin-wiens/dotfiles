@@ -13,6 +13,7 @@ base-devel
 bat
 bchunk
 bind
+bitwarden
 bluedevil
 blueman
 bluez-utils
@@ -23,7 +24,6 @@ brightnessctl
 btop
 btrfs-progs
 caddy
-calibre
 cbonsai
 cdrdao
 cdrtools
@@ -45,7 +45,6 @@ docker
 docker-compose
 dolphin-emu
 drkonqi
-droidcam
 dysk
 easytag
 efibootmgr
@@ -190,6 +189,8 @@ ly
 man-pages
 mariadb
 maven
+memtest86+
+memtest86+-efi
 milou
 mirage
 mkcert
@@ -221,7 +222,7 @@ obsidian
 ocean-sound-theme
 okular
 open-android-backup
-opencode-bin
+opencode
 openldap
 openresolv
 openrgb
@@ -263,6 +264,7 @@ powerdevil
 prettier
 print-manager
 prismlauncher
+pxplus-ibm-vga8
 pyright
 python-aiodns
 python-aiofiles
@@ -334,6 +336,7 @@ tmux
 traceroute
 tree-sitter-cli
 ttf-jetbrains-mono-nerd
+ttf-meslo-nerd
 ttf-nerd-fonts-symbols-mono
 typescript-language-server
 ufw
