@@ -1,11 +1,14 @@
 abcde
+alpaca-ai
 amarok
 amberol
 amd-ucode
 android-file-transfer
+android-studio
 arch-install-scripts
 arch-wiki-docs
 ark
+aspnet-runtime-10.0
 aspnet-runtime-9.0
 awww
 base
@@ -44,11 +47,13 @@ dnsmasq
 docker
 docker-compose
 dolphin-emu
+dotnet-runtime-10.0
 drkonqi
 dysk
 easytag
 efibootmgr
 emulationstation-de
+evtest
 exfatprogs
 eza
 fd
@@ -64,6 +69,7 @@ git
 github-cli
 glfw
 go-tools
+golangci-lint
 gopls
 gpart
 gparted
@@ -98,12 +104,14 @@ iptables
 itch-bin
 jdk-openjdk
 jdk17-openjdk
+jdk21-openjdk
 jdtls
 jellyfin-media-player
 jellyfin-server
 jellyfin-web
 k3b
 kactivitymanagerd
+kate
 kde-cli-tools
 kde-gtk-config
 kdecoration
@@ -181,6 +189,7 @@ libwebp-utils
 linux
 linux-firmware
 linux-headers
+llama.cpp-cuda-git
 love
 lua-language-server
 luarocks
@@ -194,6 +203,7 @@ memtest86+-efi
 milou
 mirage
 mkcert
+mkvtoolnix-cli
 mpv
 mpvpaper
 mullvad-vpn-bin
@@ -203,11 +213,13 @@ mypy
 navidrome
 ncdu
 nemo
+nemo-python
 neofetch
 neovim
 net-tools
 network-manager-applet
 networkmanager
+nextcloud-client
 nfs-utils
 nginx
 nil-git
@@ -221,6 +233,7 @@ obs-studio
 obsidian
 ocean-sound-theme
 okular
+ollama-cuda
 open-android-backup
 opencode
 openldap
@@ -284,6 +297,7 @@ qbittorrent
 qemu-base
 qemu-full
 qemu-hw-usb-host
+qmk
 qqc2-breeze-style
 qt5-graphicaleffects
 qt5-quickcontrols2
@@ -310,6 +324,7 @@ sox
 spectacle
 speedtest-cli
 spring-boot-cli
+sqlc
 sqlitebrowser
 starship
 steam
@@ -341,7 +356,6 @@ ttf-nerd-fonts-symbols-mono
 typescript-language-server
 ufw
 unrar
-vectorchord-bin
 virt-manager
 vscode-css-languageserver
 vscode-json-languageserver
@@ -353,6 +367,7 @@ wine-gecko
 wine-mono
 wireguard-tools
 wireplumber
+wlroots0.20
 xclip
 xdg-desktop-portal-hyprland
 xdg-desktop-portal-kde
